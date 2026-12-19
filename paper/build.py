@@ -8,7 +8,7 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.platypus import Paragraph
 from html import escape
 from math import log10, log2
-import json,sys,re
+import json,sys,re,os
 
 ROOT=Path(__file__).resolve().parents[1]
 def load(k):return json.loads((ROOT/k).read_text())
@@ -26,6 +26,8 @@ D=R-L
 navy='#0B2540'; ink='#13283B';blue='#104FAA';sea='#007973';grey='#475F72';soft='#DAE4EA'
 light='#F0F6FA'; red='#B5432B'; cyan='#A9DEDF'; white='#FFFFFF';slate='#688196'
 file=Path(sys.argv[1]) if len(sys.argv)>1 else ROOT/'Generative Computing.pdf'
+# Fix the publication timestamp for byte-stable builds of this edition.
+os.environ['SOURCE_DATE_EPOCH']='1797672360'
 c=canvas.Canvas(str(file),pagesize=(W,H),pageCompression=1,invariant=1)
 c.setTitle('Generative Computing')
 c.setAuthor('Logan Voss')
