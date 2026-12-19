@@ -1,0 +1,41 @@
+{
+  "total": 623880,
+  "sha256": "a892fce5adea42bb1834e01e2632b466def319fd4fa3cae48dbd6e47ed7fed9e",
+  "ledger": {
+    "streams": {
+      "fit.zma": 181070,
+      "test.zma": 385106,
+      "HD.zmr": 7913,
+      "PAL.zmr": 2549,
+      "joint.zmj": 9414
+    },
+    "reader": {
+      "__main__.py": 1076,
+      "scalar.py": 1364,
+      "reader.py": 1011,
+      "joint_reader.py": 1127,
+      "rec_reader.py": 858
+    },
+    "notices": {
+      "notices/arrays/data/fit/GPL-3.0.txt": 12112,
+      "notices/fields/data/GPL-2.txt": 6788,
+      "notices/fields/data/KDENLIVE-NOTICE.txt": 1857,
+      "notices/astro/data/LICENSE": 628,
+      "notices/astro/data/CATALOG.md": 1550,
+      "notices/arrays/data/fit/DATA_PROVENANCE.md": 3770,
+      "notices/arrays/data/fit/NOTICE.txt": 1000,
+      "notices/arrays/data/test/DATA_PROVENANCE.md": 1409,
+      "notices/arrays/data/test/NOTICE.txt": 1000
+    }
+  },
+  "parts": {
+    "streams": 586052,
+    "reader": 5436,
+    "notices": 30114,
+    "framing": 2278
+  },
+  "original": 18765556,
+  "files": 112,
+  "distinct_contents": 112,
+  "mismatches": 0
+}

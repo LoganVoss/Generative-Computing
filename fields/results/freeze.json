@@ -1,0 +1,81 @@
+{
+  "plans": {
+    "bi-linear_x.pgm": {
+      "source": "339b156ccbfdb022956d016d8ff015c974c6fd167bdaed9d850aa1e982fff507",
+      "trace": [
+        [
+          "X",
+          0
+        ]
+      ]
+    },
+    "bi-linear_y.pgm": {
+      "source": "14ae6257f6893bb6d7e475fb9ded89d4e2c442d23d2ed58a92df3ff0bd86dbd6",
+      "trace": [
+        [
+          "Y",
+          0
+        ]
+      ]
+    },
+    "horizontal_blinds.pgm": {
+      "source": "88fdbbaf9869803a0480c6d3c02de617466a916c8c31752f5d6851e31ca039bf",
+      "trace": [
+        [
+          "Y",
+          0
+        ]
+      ]
+    },
+    "linear_x.pgm": {
+      "source": "2946de0dab73ba419a297405f86d38a145c8363309121712f59122cbb80300b9",
+      "trace": [
+        [
+          "X",
+          27132
+        ]
+      ]
+    },
+    "linear_y.pgm": {
+      "source": "26cc01151e36724f4c93c0fe5e9c9f964967838f0a0e41cedd6c4f37a83ce8ab",
+      "trace": [
+        [
+          "Y",
+          0
+        ]
+      ]
+    },
+    "square.pgm": {
+      "source": "35567e874efb8345ebb53f0ab27b4aed16285d690573d8b7bb7994f37e591ca5",
+      "trace": [
+        [
+          ">XY",
+          0
+        ]
+      ]
+    },
+    "square2.pgm": {
+      "source": "16426e96a428be876ad39b95f7fd3e8a3bc26e9495eebc148685fea61e056526",
+      "trace": [
+        [
+          ">XY",
+          476
+        ],
+        [
+          ">XY.iJaY",
+          238
+        ],
+        [
+          ">XY.iJaY.jItX",
+          0
+        ]
+      ]
+    }
+  },
+  "scripts": {
+    "reader.py": "3eaf3d7a1bf0390b3111077e2ba3dc75e207f9a95320b1ee614c3951fb145fac",
+    "run.py": "6f43e9dd2e0d34197c86d3d267d4b719c420d7cf34f0ff52594127b4104681fc",
+    "search.py": "ef4380c5c246b2e2c5711d8c8773d3d0989cbccdcbd47d26027d55b9f3ce47bc"
+  },
+  "terms": 291
+}

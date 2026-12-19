@@ -1,0 +1,29 @@
+{
+  "exhaustive_ternary_words_through_length_8": 9841,
+  "fit": {
+    "byte_aligned_ranks": 25859,
+    "counts_xz": 708,
+    "direct_labels_xz": 27416,
+    "labels": 34672,
+    "maximum_log2_M": 15717.629719484215,
+    "minimum_log2_M": 1421.809424225091,
+    "rank_payload_sha256": "9efd3157c75c6469ab92803b40facc902a783473603beebb659b78aef1f0111a",
+    "sum_log2_M": 206758.95376296504,
+    "two_payloads": 26567,
+    "units": 32,
+    "unpadded_rank_bits": 206774
+  },
+  "test": {
+    "byte_aligned_ranks": 64089,
+    "counts_xz": 1092,
+    "direct_labels_xz": 65652,
+    "labels": 85501,
+    "maximum_log2_M": 17722.321386322183,
+    "minimum_log2_M": 904.9153154111397,
+    "rank_payload_sha256": "568c8b3af149140b64e450ead50657dce046a43fa62714352710e972237cbb43",
+    "sum_log2_M": 512464.4084584227,
+    "two_payloads": 65181,
+    "units": 64,
+    "unpadded_rank_bits": 512494
+  }
+}

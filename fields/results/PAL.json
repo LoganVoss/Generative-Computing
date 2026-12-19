@@ -1,0 +1,654 @@
+{
+  "files": {
+    "PAL_bi-linear_x.pgm": {
+      "adaptive_steps": [
+        [
+          "X",
+          0
+        ]
+      ],
+      "anchors": 1295,
+      "calibration": 25899,
+      "dimensions": [
+        720,
+        576
+      ],
+      "heldout": 387526,
+      "modes": {
+        "adaptive": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 50,
+            "digest": 32,
+            "header": 60,
+            "name": 19,
+            "patch": 0,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": "X",
+          "total": 176
+        },
+        "adaptive_base": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 50,
+            "digest": 32,
+            "header": 60,
+            "name": 19,
+            "patch": 0,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": "X",
+          "total": 176
+        },
+        "base": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 50,
+            "digest": 32,
+            "header": 60,
+            "name": 19,
+            "patch": 0,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": "X",
+          "total": 176
+        },
+        "transfer": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 50,
+            "digest": 32,
+            "header": 60,
+            "name": 19,
+            "patch": 0,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": "X",
+          "total": 176
+        }
+      },
+      "source": "339b156ccbfdb022956d016d8ff015c974c6fd167bdaed9d850aa1e982fff507",
+      "transfer_targets": 413425
+    },
+    "PAL_bi-linear_y.pgm": {
+      "adaptive_steps": [
+        [
+          "Y",
+          0
+        ]
+      ],
+      "anchors": 1295,
+      "calibration": 25899,
+      "dimensions": [
+        720,
+        576
+      ],
+      "heldout": 387526,
+      "modes": {
+        "adaptive": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 43,
+            "digest": 32,
+            "header": 60,
+            "name": 19,
+            "patch": 0,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": "Y",
+          "total": 169
+        },
+        "adaptive_base": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 43,
+            "digest": 32,
+            "header": 60,
+            "name": 19,
+            "patch": 0,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": "Y",
+          "total": 169
+        },
+        "base": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 43,
+            "digest": 32,
+            "header": 60,
+            "name": 19,
+            "patch": 0,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": "Y",
+          "total": 169
+        },
+        "transfer": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 43,
+            "digest": 32,
+            "header": 60,
+            "name": 19,
+            "patch": 0,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": "Y",
+          "total": 169
+        }
+      },
+      "source": "14ae6257f6893bb6d7e475fb9ded89d4e2c442d23d2ed58a92df3ff0bd86dbd6",
+      "transfer_targets": 413425
+    },
+    "PAL_horizontal_blinds.pgm": {
+      "adaptive_steps": [
+        [
+          "Y",
+          0
+        ]
+      ],
+      "anchors": 1279,
+      "calibration": 25187,
+      "dimensions": [
+        720,
+        560
+      ],
+      "heldout": 376734,
+      "modes": {
+        "adaptive": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 208,
+            "digest": 32,
+            "header": 38,
+            "name": 25,
+            "patch": 0,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": "Y",
+          "total": 318
+        },
+        "adaptive_base": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 208,
+            "digest": 32,
+            "header": 38,
+            "name": 25,
+            "patch": 0,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": "Y",
+          "total": 318
+        },
+        "base": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 208,
+            "digest": 32,
+            "header": 38,
+            "name": 25,
+            "patch": 0,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": "Y",
+          "total": 318
+        },
+        "transfer": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 208,
+            "digest": 32,
+            "header": 38,
+            "name": 25,
+            "patch": 0,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": "Y",
+          "total": 318
+        }
+      },
+      "source": "88fdbbaf9869803a0480c6d3c02de617466a916c8c31752f5d6851e31ca039bf",
+      "transfer_targets": 401921
+    },
+    "PAL_linear_x.pgm": {
+      "adaptive_steps": [
+        [
+          "X",
+          1705
+        ]
+      ],
+      "anchors": 1295,
+      "calibration": 25899,
+      "dimensions": [
+        720,
+        576
+      ],
+      "heldout": 387526,
+      "modes": {
+        "adaptive": {
+          "heldout_errors": 25427,
+          "ledger": {
+            "axes": 24,
+            "digest": 32,
+            "header": 60,
+            "name": 16,
+            "patch": 128,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 27132,
+          "off_cross": 27132,
+          "program": "X",
+          "total": 275
+        },
+        "adaptive_base": {
+          "heldout_errors": 25427,
+          "ledger": {
+            "axes": 24,
+            "digest": 32,
+            "header": 60,
+            "name": 16,
+            "patch": 128,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 27132,
+          "off_cross": 27132,
+          "program": "X",
+          "total": 275
+        },
+        "base": {
+          "heldout_errors": 25427,
+          "ledger": {
+            "axes": 24,
+            "digest": 32,
+            "header": 60,
+            "name": 16,
+            "patch": 128,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 27132,
+          "off_cross": 27132,
+          "program": "X",
+          "total": 275
+        },
+        "transfer": {
+          "heldout_errors": 25427,
+          "ledger": {
+            "axes": 24,
+            "digest": 32,
+            "header": 60,
+            "name": 16,
+            "patch": 128,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 27132,
+          "off_cross": 27132,
+          "program": "X",
+          "total": 275
+        }
+      },
+      "source": "2946de0dab73ba419a297405f86d38a145c8363309121712f59122cbb80300b9",
+      "transfer_targets": 413425
+    },
+    "PAL_linear_y.pgm": {
+      "adaptive_steps": [
+        [
+          "Y",
+          0
+        ]
+      ],
+      "anchors": 1295,
+      "calibration": 25899,
+      "dimensions": [
+        720,
+        576
+      ],
+      "heldout": 387526,
+      "modes": {
+        "adaptive": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 27,
+            "digest": 32,
+            "header": 60,
+            "name": 16,
+            "patch": 0,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": "Y",
+          "total": 150
+        },
+        "adaptive_base": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 27,
+            "digest": 32,
+            "header": 60,
+            "name": 16,
+            "patch": 0,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": "Y",
+          "total": 150
+        },
+        "base": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 27,
+            "digest": 32,
+            "header": 60,
+            "name": 16,
+            "patch": 0,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": "Y",
+          "total": 150
+        },
+        "transfer": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 27,
+            "digest": 32,
+            "header": 60,
+            "name": 16,
+            "patch": 0,
+            "program": 1,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": "Y",
+          "total": 150
+        }
+      },
+      "source": "26cc01151e36724f4c93c0fe5e9c9f964967838f0a0e41cedd6c4f37a83ce8ab",
+      "transfer_targets": 413425
+    },
+    "PAL_square.pgm": {
+      "adaptive_steps": [
+        [
+          ">XY",
+          0
+        ]
+      ],
+      "anchors": 1295,
+      "calibration": 25899,
+      "dimensions": [
+        720,
+        576
+      ],
+      "heldout": 387526,
+      "modes": {
+        "adaptive": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 54,
+            "digest": 32,
+            "header": 60,
+            "name": 14,
+            "patch": 0,
+            "program": 3,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": ">XY",
+          "total": 177
+        },
+        "adaptive_base": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 54,
+            "digest": 32,
+            "header": 60,
+            "name": 14,
+            "patch": 0,
+            "program": 3,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": ">XY",
+          "total": 177
+        },
+        "base": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 54,
+            "digest": 32,
+            "header": 60,
+            "name": 14,
+            "patch": 0,
+            "program": 3,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": ">XY",
+          "total": 177
+        },
+        "transfer": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 54,
+            "digest": 32,
+            "header": 60,
+            "name": 14,
+            "patch": 0,
+            "program": 3,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": ">XY",
+          "total": 177
+        }
+      },
+      "source": "35567e874efb8345ebb53f0ab27b4aed16285d690573d8b7bb7994f37e591ca5",
+      "transfer_targets": 413425
+    },
+    "PAL_square2.pgm": {
+      "adaptive_steps": [
+        [
+          ">XY",
+          29
+        ],
+        [
+          ">XY.jItX",
+          13
+        ],
+        [
+          ">XY.jItX.iJaY",
+          0
+        ]
+      ],
+      "anchors": 1295,
+      "calibration": 25899,
+      "dimensions": [
+        720,
+        576
+      ],
+      "heldout": 387526,
+      "modes": {
+        "adaptive": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 37,
+            "digest": 32,
+            "header": 60,
+            "name": 15,
+            "patch": 0,
+            "program": 13,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": ">XY.jItX.iJaY",
+          "total": 171
+        },
+        "adaptive_base": {
+          "heldout_errors": 447,
+          "ledger": {
+            "axes": 37,
+            "digest": 32,
+            "header": 60,
+            "name": 15,
+            "patch": 43,
+            "program": 3,
+            "record": 14
+          },
+          "nonzero": 476,
+          "off_cross": 476,
+          "program": ">XY",
+          "total": 204
+        },
+        "base": {
+          "heldout_errors": 447,
+          "ledger": {
+            "axes": 37,
+            "digest": 32,
+            "header": 60,
+            "name": 15,
+            "patch": 43,
+            "program": 3,
+            "record": 14
+          },
+          "nonzero": 476,
+          "off_cross": 476,
+          "program": ">XY",
+          "total": 204
+        },
+        "transfer": {
+          "heldout_errors": 0,
+          "ledger": {
+            "axes": 37,
+            "digest": 32,
+            "header": 60,
+            "name": 15,
+            "patch": 0,
+            "program": 13,
+            "record": 14
+          },
+          "nonzero": 0,
+          "off_cross": 0,
+          "program": ">XY.iJaY.jItX",
+          "total": 171
+        }
+      },
+      "source": "16426e96a428be876ad39b95f7fd3e8a3bc26e9495eebc148685fea61e056526",
+      "transfer_targets": 413425
+    }
+  },
+  "modes": {
+    "adaptive": {
+      "ledger": {
+        "axes": 443,
+        "digest": 224,
+        "header": 398,
+        "magic_count": 5,
+        "name": 124,
+        "patch": 128,
+        "program": 21,
+        "record": 98
+      },
+      "sha256": "ba91d4133191721ca01ce45feb52e94cf87126865e30d8a77e3d6aa091eba632",
+      "size": 1441
+    },
+    "adaptive_base": {
+      "ledger": {
+        "axes": 443,
+        "digest": 224,
+        "header": 398,
+        "magic_count": 5,
+        "name": 124,
+        "patch": 171,
+        "program": 11,
+        "record": 98
+      },
+      "sha256": "c926838a7fd0a4656cc4cccc38ce6f44039fcee41663597987d77cbe853415e8",
+      "size": 1474
+    },
+    "base": {
+      "ledger": {
+        "axes": 443,
+        "digest": 224,
+        "header": 398,
+        "magic_count": 5,
+        "name": 124,
+        "patch": 171,
+        "program": 11,
+        "record": 98
+      },
+      "sha256": "c926838a7fd0a4656cc4cccc38ce6f44039fcee41663597987d77cbe853415e8",
+      "size": 1474
+    },
+    "transfer": {
+      "ledger": {
+        "axes": 443,
+        "digest": 224,
+        "header": 398,
+        "magic_count": 5,
+        "name": 124,
+        "patch": 128,
+        "program": 21,
+        "record": 98
+      },
+      "sha256": "8fad535a1df745019943c693d0c0feedda8f7d693438e8f315479e07c4f13d5c",
+      "size": 1441
+    }
+  },
+  "original": 2891918,
+  "reader": 3508,
+  "solid_xz": 7548
+}

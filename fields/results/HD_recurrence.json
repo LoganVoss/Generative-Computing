@@ -1,0 +1,124 @@
+{
+  "files": [
+    {
+      "file": "HD_bi-linear_x.pgm",
+      "program": [
+        1,
+        1920
+      ],
+      "nonzero": 603,
+      "packet": 188,
+      "framing": 25,
+      "total": 213,
+      "by_depth": [
+        960,
+        205,
+        188,
+        205
+      ]
+    },
+    {
+      "file": "HD_bi-linear_y.pgm",
+      "program": [
+        1,
+        8
+      ],
+      "nonzero": 1107,
+      "packet": 242,
+      "framing": 25,
+      "total": 267,
+      "by_depth": [
+        1495,
+        252,
+        242,
+        344
+      ]
+    },
+    {
+      "file": "HD_horizontal_blinds.pgm",
+      "program": [
+        1
+      ],
+      "nonzero": 1422,
+      "packet": 538,
+      "framing": 31,
+      "total": 569,
+      "by_depth": [
+        2008,
+        538,
+        724,
+        793
+      ]
+    },
+    {
+      "file": "HD_linear_x.pgm",
+      "program": [
+        1920
+      ],
+      "nonzero": 2468,
+      "packet": 386,
+      "framing": 22,
+      "total": 408,
+      "by_depth": [
+        1383,
+        386,
+        400,
+        432
+      ]
+    },
+    {
+      "file": "HD_linear_y.pgm",
+      "program": [
+        1
+      ],
+      "nonzero": 776,
+      "packet": 154,
+      "framing": 22,
+      "total": 176,
+      "by_depth": [
+        1075,
+        154,
+        173,
+        196
+      ]
+    },
+    {
+      "file": "HD_square.pgm",
+      "program": [
+        1,
+        1920
+      ],
+      "nonzero": 4673,
+      "packet": 1722,
+      "framing": 20,
+      "total": 1742,
+      "by_depth": [
+        4872,
+        4338,
+        1722,
+        2113
+      ]
+    },
+    {
+      "file": "HD_square2.pgm",
+      "program": [
+        1,
+        1920
+      ],
+      "nonzero": 11294,
+      "packet": 4512,
+      "framing": 21,
+      "total": 4533,
+      "by_depth": [
+        7347,
+        6025,
+        4512,
+        5974
+      ]
+    }
+  ],
+  "header": 5,
+  "bytes": 7913,
+  "sha256": "4c5bb3bde50799088f8e2c8258fce2a21cd593a7be908a854a6f61f473171873",
+  "reader": 2102
+}

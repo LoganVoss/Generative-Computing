@@ -1,0 +1,32 @@
+[
+  {
+    "anchor": 22,
+    "max_power": 4,
+    "rows": 118,
+    "conditional_bits": 468
+  },
+  {
+    "anchor": 23,
+    "max_power": 4,
+    "rows": 118,
+    "conditional_bits": 258
+  },
+  {
+    "anchor": 24,
+    "max_power": 4,
+    "rows": 118,
+    "conditional_bits": 128
+  },
+  {
+    "anchor": 27,
+    "max_power": 3,
+    "rows": 118,
+    "conditional_bits": 1021
+  },
+  {
+    "anchor": 35,
+    "max_power": 4,
+    "rows": 118,
+    "conditional_bits": 382
+  }
+]

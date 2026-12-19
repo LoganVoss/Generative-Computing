@@ -1,0 +1,17 @@
+{
+  "scope": "Eight-column CSV projection only, after metadata access",
+  "target_sha256": "ee2217eb56006b62c8856967d9173a0dd93dec37dccf981e2906a9b18e65ada2",
+  "target_B": 9137,
+  "xz_B": 3888,
+  "columnwise_xz_B": 3724,
+  "packet_B": 1538,
+  "magic_B": 4,
+  "rows": 118,
+  "row_B": 13,
+  "reader_B": 1320,
+  "packet_and_source_B": 2858,
+  "deflated_reader_B": 739,
+  "zip_overhead_B": 204,
+  "pyz_B": 2481,
+  "pyz_sha256": "2f14cae7b435a9023cbbd8d58c662fcc703e3ef1b229fd53c88747bed1e63c8f"
+}

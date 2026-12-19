@@ -1,0 +1,9 @@
+# Preserve exactly the bytes recorded by the experiment and manifest.
+* -text
+*.npz binary
+*.pgm binary
+*.zme binary
+*.zma binary
+*.pyz binary
+*.jpg binary
+*.pdf binary

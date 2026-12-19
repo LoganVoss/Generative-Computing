@@ -1,0 +1,949 @@
+{
+  "prefix": {
+    "2": {
+      "solutions": 2,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 20,
+          "suffix": 4,
+          "other": 18
+        },
+        {
+          "parents": [
+            0,
+            6,
+            7
+          ],
+          "all": 21,
+          "suffix": 5,
+          "other": 19
+        }
+      ]
+    },
+    "3": {
+      "solutions": 2,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 91,
+          "suffix": 36,
+          "other": 88
+        },
+        {
+          "parents": [
+            0,
+            6,
+            7
+          ],
+          "all": 78,
+          "suffix": 31,
+          "other": 75
+        }
+      ]
+    },
+    "5": {
+      "solutions": 2,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 95,
+          "suffix": 37,
+          "other": 90
+        },
+        {
+          "parents": [
+            0,
+            6,
+            7
+          ],
+          "all": 81,
+          "suffix": 32,
+          "other": 76
+        }
+      ]
+    },
+    "10": {
+      "solutions": 2,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 97,
+          "suffix": 40,
+          "other": 87
+        },
+        {
+          "parents": [
+            0,
+            6,
+            7
+          ],
+          "all": 81,
+          "suffix": 32,
+          "other": 71
+        }
+      ]
+    },
+    "15": {
+      "solutions": 2,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 94,
+          "suffix": 33,
+          "other": 79
+        },
+        {
+          "parents": [
+            0,
+            6,
+            7
+          ],
+          "all": 93,
+          "suffix": 33,
+          "other": 78
+        }
+      ]
+    },
+    "20": {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 103,
+          "suffix": 38,
+          "other": 83
+        }
+      ]
+    },
+    "25": {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 108,
+          "suffix": 41,
+          "other": 83
+        }
+      ]
+    },
+    "30": {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 114,
+          "suffix": 47,
+          "other": 84
+        }
+      ]
+    },
+    "35": {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 83
+        }
+      ]
+    },
+    "40": {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 78
+        }
+      ]
+    },
+    "50": {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 68
+        }
+      ]
+    },
+    "60": {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 58
+        }
+      ]
+    },
+    "70": {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    }
+  },
+  "random_splits": [
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 115,
+          "suffix": 47,
+          "other": 45
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 117,
+          "suffix": 48,
+          "other": 47
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 117,
+          "suffix": 47,
+          "other": 47
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 117,
+          "suffix": 47,
+          "other": 47
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 118,
+          "suffix": 48,
+          "other": 48
+        }
+      ]
+    },
+    {
+      "solutions": 1,
+      "scores": [
+        {
+          "parents": [
+            0,
+            1,
+            5
+          ],
+          "all": 117,
+          "suffix": 47,
+          "other": 47
+        }
+      ]
+    }
+  ],
+  "random_sizes": [
+    70,
+    48
+  ],
+  "random_unique": 32,
+  "random_passed": 1529,
+  "random_total": 1536,
+  "shuffle_energy_compatible_models": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "exponent_scan": [
+    {
+      "bound": 1,
+      "max_outputs": 4,
+      "ties": [
+        [
+          10,
+          34,
+          4
+        ],
+        [
+          10,
+          34,
+          9
+        ],
+        [
+          10,
+          34,
+          18
+        ],
+        [
+          10,
+          34,
+          20
+        ],
+        [
+          22,
+          34,
+          4
+        ],
+        [
+          22,
+          34,
+          18
+        ],
+        [
+          22,
+          34,
+          20
+        ],
+        [
+          22,
+          34,
+          23
+        ],
+        [
+          22,
+          34,
+          24
+        ]
+      ]
+    },
+    {
+      "bound": 2,
+      "max_outputs": 4,
+      "ties": [
+        [
+          10,
+          34,
+          4
+        ],
+        [
+          10,
+          34,
+          9
+        ],
+        [
+          10,
+          34,
+          18
+        ],
+        [
+          10,
+          34,
+          20
+        ],
+        [
+          22,
+          34,
+          4
+        ],
+        [
+          22,
+          34,
+          18
+        ],
+        [
+          22,
+          34,
+          20
+        ],
+        [
+          22,
+          34,
+          23
+        ],
+        [
+          22,
+          34,
+          24
+        ]
+      ]
+    },
+    {
+      "bound": 3,
+      "max_outputs": 6,
+      "ties": [
+        [
+          18,
+          20,
+          27
+        ]
+      ]
+    },
+    {
+      "bound": 4,
+      "max_outputs": 6,
+      "ties": [
+        [
+          18,
+          20,
+          22
+        ],
+        [
+          18,
+          20,
+          23
+        ],
+        [
+          18,
+          20,
+          24
+        ],
+        [
+          18,
+          20,
+          27
+        ],
+        [
+          18,
+          20,
+          35
+        ]
+      ]
+    },
+    {
+      "bound": 5,
+      "max_outputs": 6,
+      "ties": [
+        [
+          18,
+          20,
+          22
+        ],
+        [
+          18,
+          20,
+          23
+        ],
+        [
+          18,
+          20,
+          24
+        ],
+        [
+          18,
+          20,
+          27
+        ],
+        [
+          18,
+          20,
+          35
+        ]
+      ]
+    }
+  ]
+}

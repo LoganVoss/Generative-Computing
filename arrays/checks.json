@@ -1,0 +1,356 @@
+{
+  "freeze_sha256": "2be151dc58f1b89a968f70b60e757f99f8869adbdb9cc5dd01d5e7c170d4317d",
+  "groups": {
+    "all": {
+      "dates": 69,
+      "denominator_exponents": [
+        55,
+        56,
+        57
+      ],
+      "direct_accumulations": 5407785,
+      "direct_products": 5407785,
+      "exact_arrays": 960,
+      "exact_generated_arrays": 480,
+      "exact_query_entries": 4320,
+      "generated_bytes": 3937080,
+      "grouped_accumulations": 2113635,
+      "grouped_products": 311040,
+      "grouping_additions": 1802595,
+      "original_bytes": 1289407,
+      "output_sha256": "f8c348addf5adb1521f4b6c6193dc199884fa0c1d4c664a92393a1dd0b86cc94",
+      "relabelled_exact_units": 96,
+      "sessions": 77,
+      "shuffled_errors": {
+        "sums_arrays": {
+          "max": 96,
+          "min": 96,
+          "total": 3072
+        },
+        "sums_cells": {
+          "max": 92612,
+          "min": 92290,
+          "total": 2956810
+        },
+        "x_arrays": {
+          "max": 96,
+          "min": 96,
+          "total": 3072
+        },
+        "x_rows": {
+          "max": 118602,
+          "min": 118430,
+          "total": 3791851
+        }
+      },
+      "summarized_counts": 103680,
+      "trial_rows": 120173,
+      "units": 96
+    },
+    "fit": {
+      "dates": 31,
+      "denominator_exponents": [
+        55,
+        56,
+        57
+      ],
+      "direct_accumulations": 1560240,
+      "direct_products": 1560240,
+      "exact_arrays": 320,
+      "exact_generated_arrays": 160,
+      "exact_query_entries": 1440,
+      "generated_bytes": 1183104,
+      "grouped_accumulations": 623760,
+      "grouped_products": 103680,
+      "grouping_additions": 520080,
+      "original_bytes": 409016,
+      "output_sha256": "7ac686f4b8cbf389f43ef9639bd93936a0b649e6109a34bf084c60b72ce48708",
+      "relabelled_exact_units": 32,
+      "sessions": 31,
+      "shuffled_errors": {
+        "sums_arrays": {
+          "max": 32,
+          "min": 32,
+          "total": 1024
+        },
+        "sums_cells": {
+          "max": 30772,
+          "min": 30553,
+          "total": 980822
+        },
+        "x_arrays": {
+          "max": 32,
+          "min": 32,
+          "total": 1024
+        },
+        "x_rows": {
+          "max": 34239,
+          "min": 34135,
+          "total": 1093804
+        }
+      },
+      "summarized_counts": 34560,
+      "trial_rows": 34672,
+      "units": 32
+    },
+    "test": {
+      "dates": 51,
+      "denominator_exponents": [
+        55,
+        56,
+        57
+      ],
+      "direct_accumulations": 3847545,
+      "direct_products": 3847545,
+      "exact_arrays": 640,
+      "exact_generated_arrays": 320,
+      "exact_query_entries": 2880,
+      "generated_bytes": 2753976,
+      "grouped_accumulations": 1489875,
+      "grouped_products": 207360,
+      "grouping_additions": 1282515,
+      "original_bytes": 880391,
+      "output_sha256": "8fe2af3de5206403889a01f2a8d2078d4b60d545e63607e877fb25ddce378353",
+      "relabelled_exact_units": 64,
+      "sessions": 56,
+      "shuffled_errors": {
+        "sums_arrays": {
+          "max": 64,
+          "min": 64,
+          "total": 2048
+        },
+        "sums_cells": {
+          "max": 61985,
+          "min": 61569,
+          "total": 1975988
+        },
+        "x_arrays": {
+          "max": 64,
+          "min": 64,
+          "total": 2048
+        },
+        "x_rows": {
+          "max": 84363,
+          "min": 84254,
+          "total": 2698047
+        }
+      },
+      "summarized_counts": 69120,
+      "trial_rows": 85501,
+      "units": 64
+    },
+    "test_new_X": {
+      "dates": 50,
+      "denominator_exponents": [
+        55,
+        56,
+        57
+      ],
+      "direct_accumulations": 3661965,
+      "direct_products": 3661965,
+      "exact_arrays": 620,
+      "exact_generated_arrays": 310,
+      "exact_query_entries": 2790,
+      "generated_bytes": 2633064,
+      "grouped_accumulations": 1421535,
+      "grouped_products": 200880,
+      "grouping_additions": 1220655,
+      "original_bytes": 843672,
+      "output_sha256": "bdf4d6493361b608f01f99478f1ee302385b0756e41fa3f70e7c2fbf434f2881",
+      "relabelled_exact_units": 62,
+      "sessions": 55,
+      "shuffled_errors": {
+        "sums_arrays": {
+          "max": 62,
+          "min": 62,
+          "total": 1984
+        },
+        "sums_cells": {
+          "max": 59951,
+          "min": 59525,
+          "total": 1910583
+        },
+        "x_arrays": {
+          "max": 62,
+          "min": 62,
+          "total": 1984
+        },
+        "x_rows": {
+          "max": 80303,
+          "min": 80188,
+          "total": 2567926
+        }
+      },
+      "summarized_counts": 66960,
+      "trial_rows": 81377,
+      "units": 62
+    },
+    "test_new_date": {
+      "dates": 38,
+      "denominator_exponents": [
+        55,
+        56,
+        57
+      ],
+      "direct_accumulations": 2734110,
+      "direct_products": 2734110,
+      "exact_arrays": 410,
+      "exact_generated_arrays": 205,
+      "exact_query_entries": 1845,
+      "generated_bytes": 1907880,
+      "grouped_accumulations": 1044210,
+      "grouped_products": 132840,
+      "grouping_additions": 911370,
+      "original_bytes": 613793,
+      "output_sha256": "3aa45eb8996f38f9f1fb9231fd8cd09f53b626b556a3e2c121d19102edacc418",
+      "relabelled_exact_units": 41,
+      "sessions": 39,
+      "shuffled_errors": {
+        "sums_arrays": {
+          "max": 41,
+          "min": 41,
+          "total": 1312
+        },
+        "sums_cells": {
+          "max": 39888,
+          "min": 39625,
+          "total": 1270896
+        },
+        "x_arrays": {
+          "max": 41,
+          "min": 41,
+          "total": 1312
+        },
+        "x_rows": {
+          "max": 59961,
+          "min": 59854,
+          "total": 1917232
+        }
+      },
+      "summarized_counts": 44280,
+      "trial_rows": 60758,
+      "units": 41
+    },
+    "test_new_session": {
+      "dates": 45,
+      "denominator_exponents": [
+        55,
+        56,
+        57
+      ],
+      "direct_accumulations": 3174255,
+      "direct_products": 3174255,
+      "exact_arrays": 520,
+      "exact_generated_arrays": 260,
+      "exact_query_entries": 2340,
+      "generated_bytes": 2263272,
+      "grouped_accumulations": 1226565,
+      "grouped_products": 168480,
+      "grouping_additions": 1058085,
+      "original_bytes": 738894,
+      "output_sha256": "ea40d5cec9cb1ff701b71e59998ab763ba2ca963b45a0b44eb79e3af1988b84c",
+      "relabelled_exact_units": 52,
+      "sessions": 46,
+      "shuffled_errors": {
+        "sums_arrays": {
+          "max": 52,
+          "min": 52,
+          "total": 1664
+        },
+        "sums_cells": {
+          "max": 50410,
+          "min": 50091,
+          "total": 1606881
+        },
+        "x_arrays": {
+          "max": 52,
+          "min": 52,
+          "total": 1664
+        },
+        "x_rows": {
+          "max": 69606,
+          "min": 69509,
+          "total": 2225942
+        }
+      },
+      "summarized_counts": 56160,
+      "trial_rows": 70539,
+      "units": 52
+    }
+  },
+  "ledgers": {
+    "fit": {
+      "body_lengths": 40,
+      "header": 8,
+      "instructions": 22,
+      "literals_xz": 179056,
+      "patches_xz": 0,
+      "schema_names_shapes_digests_xz": 1924,
+      "slot_and_code_lengths": 20
+    },
+    "test": {
+      "body_lengths": 40,
+      "header": 8,
+      "instructions": 22,
+      "literals_xz": 381608,
+      "patches_xz": 0,
+      "schema_names_shapes_digests_xz": 3408,
+      "slot_and_code_lengths": 20
+    }
+  },
+  "overlap": {
+    "X": {
+      "distinct_fit": 32,
+      "distinct_test": 62,
+      "test_matching_fit": 2
+    },
+    "Y": {
+      "distinct_fit": 32,
+      "distinct_test": 64,
+      "test_matching_fit": 0
+    },
+    "condition_X": {
+      "distinct_fit": 9,
+      "distinct_test": 10,
+      "test_matching_fit": 62
+    },
+    "condition_index": {
+      "distinct_fit": 32,
+      "distinct_test": 62,
+      "test_matching_fit": 2
+    },
+    "condition_n": {
+      "distinct_fit": 28,
+      "distinct_test": 52,
+      "test_matching_fit": 11
+    },
+    "fold": {
+      "distinct_fit": 32,
+      "distinct_test": 64,
+      "test_matching_fit": 0
+    },
+    "normalized_X": {
+      "distinct_fit": 9,
+      "distinct_test": 10,
+      "test_matching_fit": 62
+    },
+    "scale": {
+      "distinct_fit": 4,
+      "distinct_test": 4,
+      "test_matching_fit": 64
+    },
+    "shared_dates": 13,
+    "shared_sessions": 10,
+    "sums": {
+      "distinct_fit": 32,
+      "distinct_test": 64,
+      "test_matching_fit": 0
+    },
+    "val_masks": {
+      "distinct_fit": 32,
+      "distinct_test": 64,
+      "test_matching_fit": 0
+    }
+  },
+  "shuffles_per_unit": 32
+}

@@ -1,0 +1,59 @@
+{
+  "candidates": [
+    {
+      "anchor": "n_HI_ring_cm-3",
+      "selector": 0,
+      "overhead": 7,
+      "instructions": 45,
+      "base": 1124,
+      "bits": 1021,
+      "rank": 128,
+      "bytes": 1304
+    },
+    {
+      "anchor": "dot_e_paper_1e-28",
+      "selector": 1,
+      "overhead": 7,
+      "instructions": 45,
+      "base": 1212,
+      "bits": 382,
+      "rank": 48,
+      "bytes": 1312
+    },
+    {
+      "anchor": "SN_weaver",
+      "selector": 2,
+      "overhead": 7,
+      "instructions": 45,
+      "base": 1244,
+      "bits": 128,
+      "rank": 16,
+      "bytes": 1312
+    },
+    {
+      "anchor": "SN_num",
+      "selector": 3,
+      "overhead": 7,
+      "instructions": 45,
+      "base": 1232,
+      "bits": 258,
+      "rank": 33,
+      "bytes": 1317
+    },
+    {
+      "anchor": "p_rad_cgs",
+      "selector": 4,
+      "overhead": 7,
+      "instructions": 45,
+      "base": 1184,
+      "bits": 468,
+      "rank": 59,
+      "bytes": 1295
+    }
+  ],
+  "best": "p_rad_cgs",
+  "pyz": 2389,
+  "deflated_reader": 890,
+  "zip_framing": 204,
+  "source": 1700
+}

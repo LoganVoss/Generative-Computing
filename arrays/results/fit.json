@@ -1,0 +1,547 @@
+{
+  "array_bytes": 2324752,
+  "files": 32,
+  "hashes": {
+    "ar090316_1_a7.npz": "184a9efb2c7690798da5bd0c35170d825abcf1af1fa4db13cf55229ab004d25d",
+    "ar090325_5_a3.npz": "092ad2d4a53c2e18d2970854c81286de9b4f8a213cd6fa1c19b4e09caf90793c",
+    "ar090617_3_b5.npz": "626eddbd1d618533716e108dc9b32e7b7f1434d1f272c21b3aecc791c066a2d0",
+    "ar090713_6_a3.npz": "7a3b4c40fca6cec158864c6ad6f11f2dac6b68d5c6b716cd8d2736b5c0052c70",
+    "ar100412_3_a9.npz": "66bf1364c02835033d2a3be30b76ad39361ff80d0fc5b1ba501226acf0d78646",
+    "ar100414_1_a8.npz": "6e7fd4997abc5c0d4eff722b56e07e2044cb68241ac327732b5857ea1ca9773d",
+    "ar100421_1_a1.npz": "342f9cd160be8c12d442199928ca2401a4eefbacc37d9c1db8f7bf31b13f074a",
+    "ar100429_1_a3.npz": "71e50c0289a2cc0aefa0f03810ec96021333bd32981370fe0fec53358d2ef716",
+    "ar100505_2_a7.npz": "efd6861694c98004c41b9cd455152f6c4edbbb490f249896a4c40f69525d64af",
+    "ar100507_3_a1.npz": "fc5dc2a3790201b9e09636c2a583257ba319835187185766ee48cf44f8525e20",
+    "ar100511_2_b5.npz": "08bfeb6fbd16aa708ea0ab7dcac4df2cfa1e84f725c548f93dc39f5153cd9537",
+    "ar100514_2_a7.npz": "d2ff9ffbed9e51aeabf06403a7980656741bf6c9991450229c0518ee5e1d5b87",
+    "ar100528_1_b3.npz": "8493140d94f587fc3ecbacb57ae736ecb9ca7e705dfe3f10dde49cdeb0574785",
+    "ar100608_1_a3.npz": "d4537c59e60686844d2896bc0031845ebc2bcbb01d2c1b4980fcfa1be4a4ea08",
+    "ar100608_1_a4.npz": "ad817e277fb153e03dbe85e430d680e9fb40334321e8811f2dc85e58b5fc5de6",
+    "ar100615_1_a3.npz": "1c62a1612fd508352635e8278b17d29dae2bfdc6bb85792776a3329dd756c696",
+    "fe111019_2_a1.npz": "0a803e11f2552bd7039e33b8139159c8d7fc340137d4d0026c124d47d20d7c3d",
+    "fe111021_1_a3.npz": "68caea98e4c3edae7b64aed589a9af838bcf15116750b28576188cb02a387c66",
+    "fe111025_1_a4.npz": "f5972101846416c9f60665ca2bbe8f317d7a6fbe881572a7c5179987bf27cd8f",
+    "fe111117_2_a1.npz": "3c5235e8ad0679d666485eff4982422faa2fa776f15e6e7b330e782cb65c3c19",
+    "fe111229_5_a5.npz": "bb555dc20c8fa9a091a9535e11b87d77c469bb016abf82747bf3209926b358c3",
+    "fe111230_4_a4.npz": "ce7bd564057554322fbb949c29c243079eafb5e912bfff37cac09b9b8686ea60",
+    "fe120111_5_a12.npz": "44cedfe5ea7171e9a981256ae51248d1a24f6564e9d5d61146f87555ccd006e2",
+    "fe120113_2_a2.npz": "891da4c09cd78c6649eda835e2e1868e0b759aeb15b974e8d5d5a1543e8ef412",
+    "fe120124_2_a4.npz": "d07b2d8d810d71bb03e11b6746f683245fdcbe546459f0ed5802603c4ab7ed79",
+    "fe120126_1_a2.npz": "1bdf6462263fc1f6d5106f601c142de8809fc51b5d4c3878072a1fa33a20f808",
+    "fe120127_2_a7.npz": "f896048544c4c6ca74e8c22a8eec756fc4d7e37cd136c767e11ecab3c9b4b14b",
+    "fe120309_6_a11.npz": "a8df2c329af47822c556cf6fd9df531df5369cd55a198149d4f352d8a6a45291",
+    "fe120320_3_a2.npz": "6539418899d179493d2bbd50022a5a16bd31f6a2d4f523494f05a41cad026366",
+    "fe120321_1_a5.npz": "9701c6b01609c146b5b3e7a054845cc54c126058a038edd72757d6e7f21a0d25",
+    "fe120328_4_a2.npz": "c4451e08751cf08c2993009063fe9b525178bb5974145f0d73f831f68c52e646",
+    "fe120330_3_a7.npz": "7820114fc4dbc56f1c5161b7f48c12b9051fb387485ab6a39729d2e76e284050"
+  },
+  "modes": {
+    "full": {
+      "bytes": 181070,
+      "ledger": {
+        "body_lengths": 40,
+        "header": 8,
+        "instructions": 22,
+        "literals_xz": 179056,
+        "patches_xz": 0,
+        "schema_names_shapes_digests_xz": 1924,
+        "slot_and_code_lengths": 20
+      },
+      "sha256": "7fa922e384624bc761cb687ec5ae1e00c9c22d3532f8e0868cbf53b69d35b852",
+      "slots": [
+        {
+          "data_bytes": 1040160,
+          "exact_members": 0,
+          "literal_cost": 148912,
+          "name": "Y",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "B",
+          "total_record": 148918,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 55296,
+          "exact_members": 0,
+          "literal_cost": 736,
+          "name": "condition_X",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "C",
+          "total_record": 742,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 768,
+          "exact_members": 32,
+          "literal_cost": 96,
+          "name": "scale",
+          "predicted_bytes": 768,
+          "program": "mC",
+          "slot": "E",
+          "total_record": 8,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 55296,
+          "exact_members": 32,
+          "literal_cost": 704,
+          "name": "normalized_X",
+          "predicted_bytes": 55296,
+          "program": "/CE",
+          "slot": "D",
+          "total_record": 9,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 34672,
+          "exact_members": 0,
+          "literal_cost": 27416,
+          "name": "condition_index",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "F",
+          "total_record": 27422,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 832128,
+          "exact_members": 32,
+          "literal_cost": 37140,
+          "name": "X",
+          "predicted_bytes": 832128,
+          "program": "@eFuFC",
+          "slot": "A",
+          "total_record": 12,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 18432,
+          "exact_members": 32,
+          "literal_cost": 708,
+          "name": "condition_n",
+          "predicted_bytes": 18432,
+          "program": "seFuF",
+          "slot": "G",
+          "total_record": 11,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 276480,
+          "exact_members": 32,
+          "literal_cost": 23072,
+          "name": "sums",
+          "predicted_bytes": 276480,
+          "program": "@euFFB",
+          "slot": "H",
+          "total_record": 12,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 2304,
+          "exact_members": 0,
+          "literal_cost": 872,
+          "name": "fold",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "I",
+          "total_record": 878,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 9216,
+          "exact_members": 0,
+          "literal_cost": 1120,
+          "name": "val_masks",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "J",
+          "total_record": 1126,
+          "unequal_bytes": 0
+        }
+      ],
+      "standalone_source": 184431
+    },
+    "layout": {
+      "bytes": 242768,
+      "ledger": {
+        "body_lengths": 40,
+        "header": 8,
+        "instructions": 0,
+        "literals_xz": 240776,
+        "patches_xz": 0,
+        "schema_names_shapes_digests_xz": 1924,
+        "slot_and_code_lengths": 20
+      },
+      "sha256": "0b69871c1726e88cb68365bf3c17fa851dcb1fd090820ea866794acd3902203b",
+      "slots": [
+        {
+          "data_bytes": 832128,
+          "exact_members": 0,
+          "literal_cost": 37140,
+          "name": "X",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "A",
+          "total_record": 37146,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 1040160,
+          "exact_members": 0,
+          "literal_cost": 148912,
+          "name": "Y",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "B",
+          "total_record": 148918,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 55296,
+          "exact_members": 0,
+          "literal_cost": 736,
+          "name": "condition_X",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "C",
+          "total_record": 742,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 55296,
+          "exact_members": 0,
+          "literal_cost": 704,
+          "name": "normalized_X",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "D",
+          "total_record": 710,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 768,
+          "exact_members": 0,
+          "literal_cost": 96,
+          "name": "scale",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "E",
+          "total_record": 102,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 34672,
+          "exact_members": 0,
+          "literal_cost": 27416,
+          "name": "condition_index",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "F",
+          "total_record": 27422,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 18432,
+          "exact_members": 0,
+          "literal_cost": 708,
+          "name": "condition_n",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "G",
+          "total_record": 714,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 276480,
+          "exact_members": 0,
+          "literal_cost": 23072,
+          "name": "sums",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "H",
+          "total_record": 23078,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 2304,
+          "exact_members": 0,
+          "literal_cost": 872,
+          "name": "fold",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "I",
+          "total_record": 878,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 9216,
+          "exact_members": 0,
+          "literal_cost": 1120,
+          "name": "val_masks",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "J",
+          "total_record": 1126,
+          "unequal_bytes": 0
+        }
+      ],
+      "standalone_source": 246129
+    },
+    "pair": {
+      "bytes": 241239,
+      "ledger": {
+        "body_lengths": 40,
+        "header": 8,
+        "instructions": 7,
+        "literals_xz": 239240,
+        "patches_xz": 0,
+        "schema_names_shapes_digests_xz": 1924,
+        "slot_and_code_lengths": 20
+      },
+      "sha256": "60acf31aba158cc46bbdfa270a388c3518a6bfebe6c80ff4285e3693b638806f",
+      "slots": [
+        {
+          "data_bytes": 832128,
+          "exact_members": 0,
+          "literal_cost": 37140,
+          "name": "X",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "A",
+          "total_record": 37146,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 1040160,
+          "exact_members": 0,
+          "literal_cost": 148912,
+          "name": "Y",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "B",
+          "total_record": 148918,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 55296,
+          "exact_members": 32,
+          "literal_cost": 736,
+          "name": "condition_X",
+          "predicted_bytes": 55296,
+          "program": "uA",
+          "slot": "C",
+          "total_record": 8,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 768,
+          "exact_members": 32,
+          "literal_cost": 96,
+          "name": "scale",
+          "predicted_bytes": 768,
+          "program": "mA",
+          "slot": "E",
+          "total_record": 8,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 55296,
+          "exact_members": 32,
+          "literal_cost": 704,
+          "name": "normalized_X",
+          "predicted_bytes": 55296,
+          "program": "/CE",
+          "slot": "D",
+          "total_record": 9,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 34672,
+          "exact_members": 0,
+          "literal_cost": 27416,
+          "name": "condition_index",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "F",
+          "total_record": 27422,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 18432,
+          "exact_members": 0,
+          "literal_cost": 708,
+          "name": "condition_n",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "G",
+          "total_record": 714,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 276480,
+          "exact_members": 0,
+          "literal_cost": 23072,
+          "name": "sums",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "H",
+          "total_record": 23078,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 2304,
+          "exact_members": 0,
+          "literal_cost": 872,
+          "name": "fold",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "I",
+          "total_record": 878,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 9216,
+          "exact_members": 0,
+          "literal_cost": 1120,
+          "name": "val_masks",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "J",
+          "total_record": 1126,
+          "unequal_bytes": 0
+        }
+      ],
+      "standalone_source": 244600
+    },
+    "single": {
+      "bytes": 241239,
+      "ledger": {
+        "body_lengths": 40,
+        "header": 8,
+        "instructions": 7,
+        "literals_xz": 239240,
+        "patches_xz": 0,
+        "schema_names_shapes_digests_xz": 1924,
+        "slot_and_code_lengths": 20
+      },
+      "sha256": "60acf31aba158cc46bbdfa270a388c3518a6bfebe6c80ff4285e3693b638806f",
+      "slots": [
+        {
+          "data_bytes": 832128,
+          "exact_members": 0,
+          "literal_cost": 37140,
+          "name": "X",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "A",
+          "total_record": 37146,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 1040160,
+          "exact_members": 0,
+          "literal_cost": 148912,
+          "name": "Y",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "B",
+          "total_record": 148918,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 55296,
+          "exact_members": 32,
+          "literal_cost": 736,
+          "name": "condition_X",
+          "predicted_bytes": 55296,
+          "program": "uA",
+          "slot": "C",
+          "total_record": 8,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 768,
+          "exact_members": 32,
+          "literal_cost": 96,
+          "name": "scale",
+          "predicted_bytes": 768,
+          "program": "mA",
+          "slot": "E",
+          "total_record": 8,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 55296,
+          "exact_members": 32,
+          "literal_cost": 704,
+          "name": "normalized_X",
+          "predicted_bytes": 55296,
+          "program": "/CE",
+          "slot": "D",
+          "total_record": 9,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 34672,
+          "exact_members": 0,
+          "literal_cost": 27416,
+          "name": "condition_index",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "F",
+          "total_record": 27422,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 18432,
+          "exact_members": 0,
+          "literal_cost": 708,
+          "name": "condition_n",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "G",
+          "total_record": 714,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 276480,
+          "exact_members": 0,
+          "literal_cost": 23072,
+          "name": "sums",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "H",
+          "total_record": 23078,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 2304,
+          "exact_members": 0,
+          "literal_cost": 872,
+          "name": "fold",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "I",
+          "total_record": 878,
+          "unequal_bytes": 0
+        },
+        {
+          "data_bytes": 9216,
+          "exact_members": 0,
+          "literal_cost": 1120,
+          "name": "val_masks",
+          "predicted_bytes": 0,
+          "program": "",
+          "slot": "J",
+          "total_record": 1126,
+          "unequal_bytes": 0
+        }
+      ],
+      "standalone_source": 244600
+    }
+  },
+  "original": 409016,
+  "reader_bytes": 3361,
+  "solid_xz": 352772
+}

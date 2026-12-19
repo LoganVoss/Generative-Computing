@@ -1,0 +1,32 @@
+THIRD-PARTY DATA NOTICE — MANTE ET AL. (2013)
+
+Original research attribution:
+Valerio Mante, David Sussillo, Krishna V. Shenoy, and William T. Newsome.
+Context-dependent computation by recurrent dynamics in prefrontal cortex.
+Nature 503, 78–84 (2013). DOI: 10.1038/nature12742.
+
+Source: https://www.ini.uzh.ch/en/research/groups/mante/data.html
+Notice checked: 2026-11-22 UTC.
+
+The authors' hosting page states:
+"All the data and code below are made available under the GPL3 license,
+unless specified otherwise under the corresponding link."
+
+The upstream GPLv3 notice is retained for the selected/aggregated Mante-derived
+data in biological/data/analysis/ and their lossless encoded representations in
+biological/results/packets/. The full unmodified GNU GPL version 3 text is in
+licenses/GPL-3.0.txt at the package root. Original rights and attribution are not
+reassigned by this package.
+
+This package modifies the form of the selected data: response-independent unit
+selection, conversion of the first 750 stored response samples to 15 consecutive
+50-ms count bins, input normalization, and creation of analysis-only fold and
+validation assignments. DATA_PROVENANCE.md and prepare_data.py document these
+changes. The frozen analysis inputs are supplied in openly readable NumPy files;
+the original source archive is available at the university download URL recorded
+in DATA_PROVENANCE.md, together with its verified SHA-256.
+
+The source researchers did not author or endorse this package's new model
+comparison, split assignments, diagrams, or interpretation. No new copyright
+holder, broader license grant, or original-data authorship is asserted here.
+The upstream license text, including its warranty provisions, is preserved.

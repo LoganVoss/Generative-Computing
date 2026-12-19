@@ -1,0 +1,61 @@
+{
+  "xz": {
+    "arrays/data/test": {
+      "source": 880391,
+      "files": 64,
+      "framed_bytes": 885010,
+      "xz6": 757496,
+      "sum_xz6": 827032
+    },
+    "arrays/data/fit": {
+      "source": 409016,
+      "files": 32,
+      "framed_bytes": 411298,
+      "xz6": 354216,
+      "sum_xz6": 382592
+    },
+    "astro": {
+      "source": 68639,
+      "files": 2,
+      "framed_bytes": 68817,
+      "xz6": 15964,
+      "sum_xz6": 16008
+    },
+    "fields": {
+      "source": 17407510,
+      "files": 14,
+      "framed_bytes": 17408459,
+      "xz6": 26816,
+      "sum_xz6": 28160
+    },
+    "": {
+      "source": 18765556,
+      "files": 112,
+      "framed_bytes": 18773560,
+      "xz6": 1135932,
+      "sum_xz6": 1253792
+    }
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "platform": "Darwin",
+    "machine": "arm64",
+    "zlib": "1.2.12",
+    "inventory": {
+      "interpreter": {
+        "files": 1,
+        "bytes": 18058560
+      },
+      "libpython": {
+        "files": 0,
+        "bytes": 0
+      },
+      "standard_library": {
+        "files": 747,
+        "bytes": 14160824
+      }
+    },
+    "total": 32219384,
+    "with_capsule": 32843264
+  }
+}

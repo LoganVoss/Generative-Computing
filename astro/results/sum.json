@@ -1,0 +1,17 @@
+{
+  "target": 9137,
+  "target_sha256": "ee2217eb56006b62c8856967d9173a0dd93dec37dccf981e2906a9b18e65ada2",
+  "rows": 118,
+  "sum_min": 4143465,
+  "sum_max": 1305673531,
+  "sum_bytes": 472,
+  "header": 4,
+  "program": 45,
+  "xz": 1292,
+  "packet": 1341,
+  "source": 1822,
+  "pyz": 2503,
+  "deflated_code": 958,
+  "zip_overhead": 204,
+  "exhaustive": 6550
+}
